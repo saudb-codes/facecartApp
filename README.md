@@ -92,25 +92,25 @@ Another challenge was working with React and TypeScript while developing the app
 
 The homepage allows users to describe their skincare concerns and optionally upload a photo to begin the personalized skincare shopping process.
 
-![Application Homepage](Screenshot%202026-11-27%20113833.png)
+[Application Homepage](https://github.com/saudb-codes/facecartApp/blob/main/Screenshot%202026-11-27%20113833.png)
 
 ### 2. Personalized Questionnaire
 
 The application asks users a series of questions to gather additional information about their skin, including potential ingredient allergies.
 
-![Personalized Questionnaire](Screenshot%202026-11-27%20113900.png)
+[Personalized Questionnaire](https://github.com/saudb-codes/facecartApp/blob/main/Screenshot%202026-11-27%20113900.png)
 
 ### 3. Skin Context Profile
 
 The application generates a personalized profile displaying primary concerns, potential triggers, sensitivity information, oil production, and an analysis confidence score.
 
-![Skin Context Profile](Screenshot%202026-11-27%20113915.png)
+[Skin Context Profile](https://github.com/saudb-codes/facecartApp/blob/main/Screenshot%202026-11-27%20113915.png)
 
 ### 4. Personalized Skincare Strategies
 
 Users can compare three different skincare strategies based on product previews, compatibility scores, estimated costs, and application-generated risk levels.
 
-![Personalized Skincare Strategies](Screenshot%202026-11-27%20113928.png)
+[Personalized Skincare Strategies](https://github.com/saudb-codes/facecartApp/blob/main/Screenshot%202026-11-27%20113928.png)
 
 ## Quick Start
 

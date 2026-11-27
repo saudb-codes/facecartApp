@@ -112,6 +112,8 @@ Users can compare three different skincare strategies based on product previews,
 
 [Personalized Skincare Strategies](https://github.com/saudb-codes/facecartApp/blob/main/Screenshot%202026-11-27%20113928.png)
 
+[Video Demonstration]( https://lnkd.in/gCj54swt)
+
 ## Quick Start
 
 Install all dependencies:

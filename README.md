@@ -2,19 +2,19 @@
 
 ## Project Overview
 
-Face Cart is an AI-powered skincare shopping validator developed as a team-based hackathon project. The application helps users build personalized, budget-friendly skincare routines while checking for potential ingredient conflicts.
+Face Cart is an AI-powered skincare shopping validator developed as a team-based hackathon project. The application helps users build personalized, budget-friendly skincare routines while identifying potential ingredient conflicts.
 
 The application combines artificial intelligence with a deterministic rules engine to recommend compatible skincare products based on user preferences, skin concerns, allergies, and budget.
 
-Face Cart is an educational application, not a medical diagnosis tool or an online store.
+Face Cart is an educational shopping support application, not a medical diagnosis tool or an online store.
 
 ## Project Objectives
 
 - Help users make informed skincare purchasing decisions.
 - Identify potential ingredient conflicts between products.
-- Generate personalized skincare routines based on user preferences.
+- Generate personalized skincare routines.
 - Optimize product recommendations based on budget.
-- Combine AI capabilities with rule-based product validation.
+- Combine artificial intelligence with rule-based product validation.
 
 ## My Contributions
 
@@ -31,7 +31,7 @@ As a member of the development team, I contributed to:
 - Personalized skincare intake questionnaire
 - Optional photo analysis
 - AI-generated skin context profiles
-- Three personalized treatment strategies
+- Three personalized skincare strategies
 - Deterministic compatibility scoring engine
 - Ingredient conflict detection
 - AM/PM skincare routines
@@ -39,6 +39,7 @@ As a member of the development team, I contributed to:
 - Existing product compatibility checking
 - Allergy filtering
 - Budget optimization
+- Refill predictor
 - High contrast accessibility mode
 - Local storage without requiring user accounts
 
@@ -75,47 +76,51 @@ Validated Shopping Cart
 External Purchase Links
 ```
 
-AI is used for intake question generation, profile extraction, and treatment strategy selection.
+AI is used for intake question generation, profile extraction, and strategy selection.
 
-The deterministic engine handles product selection, compatibility scoring, conflict checking, budget optimization, and cart validation.
+The deterministic rules engine handles product selection, compatibility scoring, ingredient conflict checking, budget optimization, and cart validation.
 
 ## Challenges and Solutions
 
-One challenge during development was integrating artificial intelligence while maintaining consistent product recommendations. The application separates AI-generated user profiles from deterministic product validation to address this issue.
+One challenge during development was integrating artificial intelligence while maintaining consistent product recommendations. Our team addressed this by separating AI-generated user profiles from deterministic product validation.
 
-Another challenge was learning and working with React and TypeScript while collaborating with teammates during the hackathon.
-
-Working within a limited development period required communication, adaptability, and effective teamwork.
+Another challenge was working with React and TypeScript while developing the application within a limited hackathon timeframe. Collaborating with teammates helped me adapt to unfamiliar technologies and improve my technical problem-solving skills.
 
 ## Project Screenshots
 
 ### 1. Application Homepage
 
-The application introduces users to the skincare shopping validation process.
+The homepage allows users to describe their skincare concerns and optionally upload a photo to begin the personalized skincare shopping process.
 
-![Application Homepage](facecart-homepage.png)
+![Application Homepage](Screenshot%202026-11-27%20113833.png)
 
-### 2. Personalized Recommendations
+### 2. Personalized Questionnaire
 
-The application provides personalized skincare strategies based on user inputs and preferences.
+The application asks users a series of questions to gather additional information about their skin, including potential ingredient allergies.
 
-![Personalized Recommendations](facecart-recommendations.png)
+![Personalized Questionnaire](Screenshot%202026-11-27%20113900.png)
 
-### 3. Shopping Cart
+### 3. Skin Context Profile
 
-The validated shopping cart displays selected skincare products and compatibility information.
+The application generates a personalized profile displaying primary concerns, potential triggers, sensitivity information, oil production, and an analysis confidence score.
 
-![Shopping Cart](facecart-cart.png)
+![Skin Context Profile](Screenshot%202026-11-27%20113915.png)
+
+### 4. Personalized Skincare Strategies
+
+Users can compare three different skincare strategies based on product previews, compatibility scores, estimated costs, and application-generated risk levels.
+
+![Personalized Skincare Strategies](Screenshot%202026-11-27%20113928.png)
 
 ## Quick Start
 
-Install dependencies:
+Install all dependencies:
 
 ```bash
 npm install
 ```
 
-Create the environment configuration:
+Create the environment configuration file:
 
 ```bash
 cp backend/.env.example backend/.env
@@ -123,7 +128,7 @@ cp backend/.env.example backend/.env
 
 Add your own OpenAI API key to the environment file if needed.
 
-Start the application:
+Start the frontend and backend:
 
 ```bash
 npm run dev
@@ -132,7 +137,7 @@ npm run dev
 - Frontend: http://localhost:5173
 - Backend API: http://localhost:5000
 
-The application also supports a deterministic fallback when an OpenAI API key is unavailable.
+The application supports a deterministic fallback when an OpenAI API key is unavailable.
 
 ## Environment Variables
 
@@ -148,7 +153,7 @@ The application also supports a deterministic fallback when an OpenAI API key is
 | Command | Description |
 |---|---|
 | npm run dev | Run frontend and backend |
-| npm run build | Build for production |
+| npm run build | Build application for production |
 | npm run start | Start production application |
 | cd backend && npm test | Run Jest tests |
 
@@ -164,7 +169,7 @@ Through this project, I gained practical experience in:
 - Solving technical problems under time constraints.
 - Adapting to unfamiliar technologies.
 
-This hackathon helped me strengthen my technical skills, teamwork, and interest in full-stack and backend software development.
+This hackathon helped me strengthen my technical skills, improve my teamwork abilities, and develop my interest in full-stack and backend software development.
 
 ## Project Credits
 
